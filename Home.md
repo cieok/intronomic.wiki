@@ -1,1 +1,1 @@
-Welcome to the intronomic wiki! Test
+Welcome to the intronomic wiki!
